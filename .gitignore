@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+venv/
+
+# Dependências e artefatos do frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env*
+!frontend/.env.example
+
+# Checkpoints intermediários do treinamento (podem ser regenerados)
+utils/train_model/zapguard_checkpoints/
+utils/notebooks/zapguard_checkpoints/
+
+# Pesos do modelo final (arquivo grande ~438MB, usar Git LFS ou hospedar separado)
+utils/train_model/zapguard_model_final/
+utils/notebooks/zapguard_model_final/
