@@ -93,29 +93,7 @@ Exemplo de corpo da solicitação:
 
 ```json
 {
-
-[FP #1] "Câmera bastante boa, 10.1mega pixels, 3optical e 5digital dooms. Tenha uma linda férias, fique seguro e espero que você tenha uma boa viagem! Feliz ano novo para vocês dois!",
-
-[FP #2] "SORRY IM STYLE FUCKED APÓS ÚLTIMA NOITE WENT TOBED AT 430 GOT UP 4 WORK AT 630",
-
-[FP #3] "Hey...Great deal...Farm tour 9am a 5pm $95/pax, $50 depósito até 16 de maio",
-
-[FP #4] "Abra o rebtel com o firefox. Quando ele carrega, basta colocar mais sinal no local do nome do usuário, e ele irá mostrar-lhe dois números. O número inferior é o meu número. Uma vez que você escolher esse número, o pin será exibido bem!",
-
-[FP #5] "Olá.Damn esta coisa de Natal.Eu acho que eu decidi manter este mp3 que não funciona.",
-
-[FN #1] "ROMCAPspam Todo mundo ao redor deve estar respondendo bem à sua presença, pois você é tão quente e saindo.",
-
-[FN #2] "O dinheiro que eu ganhei ganhou o número 946 do que eu faço o próximo",
-
-[FN #3] "Você já recebeu seu conteúdo móvel.",
-
-[FN #4] "Get 2 Burger King antes do 1o de Setembro e vá Large ou Super com Coca-Cola e saia um vencedor",
-
-[FN #5] "Você percebe que em cerca de 40 anos, teremos milhares de mulheres velhas correndo com tatuagens?",
-
-[FN #6] "Filthy histórias e meninas esperando por você",
-
+  "text": "Oi, tudo bem? Que horas a gente vai se encontrar hoje na faculdade para revisar os slides?"
 }
 ```
 
