@@ -77,9 +77,8 @@ Abra `http://127.0.0.1:5173`. Mantenha o backend e a interface rodando em termin
 
 1. Abra `utils/notebooks/zapguard_treino.ipynb` no Colab.
 2. Selecione um ambiente com GPU, se disponível.
-3. Envie `utils/train_model/dataset_pt_completo.csv` para o ambiente e ajuste o caminho de leitura no notebook, se necessário.
-4. Execute as etapas de treinamento até a exportação do modelo.
-5. Baixe a pasta `zapguard_model_final` gerada e coloque-a em `utils/train_model/` no projeto.
+3. Execute as etapas de treinamento até a exportação do modelo.
+4. Baixe a pasta `zapguard_model_final` gerada e coloque-a em `utils/train_model/` no projeto.
 
 O ambiente do Colab é temporário; baixe os arquivos do modelo antes de encerrar a sessão.
 
